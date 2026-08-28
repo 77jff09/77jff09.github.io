@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - Hybrid Battery Admin Panel</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="admin-login-page">
+    <div class="admin-login">
+        <div class="admin-login-box">
+            <div style="text-align: center; margin-bottom: 30px;">
+                <div class="logo-icon" style="margin: 0 auto 15px; width: 60px; height: 60px; font-size: 24px;">HB</div>
+                <h2 style="margin-bottom: 5px;">Admin Panel</h2>
+                <p style="color: var(--text-gray); font-size: 14px;">Hybrid Battery Co., Ltd.</p>
+            </div>
+            
+            <form id="loginForm">
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" id="username" name="username" required placeholder="Enter username">
+                </div>
+                
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="password" name="password" required placeholder="Enter password">
+                </div>
+                
+                <div style="margin-bottom: 20px;">
+                    <label style="display: flex; align-items: center; gap: 8px; cursor: pointer; font-size: 14px; color: var(--text-gray);">
+                        <input type="checkbox" name="remember">
+                        Remember me
+                    </label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary" style="width: 100%; padding: 14px; font-size: 16px;">
+                    Sign In
+                </button>
+            </form>
+            
+            <div style="margin-top: 25px; padding-top: 20px; border-top: 1px solid var(--border-color); text-align: center;">
+                <a href="index.html" style="color: var(--text-gray); font-size: 14px;">← Back to Website</a>
+            </div>
+            
+            <div style="margin-top: 20px; padding: 15px; background: var(--bg-light); border-radius: 8px; font-size: 13px; color: var(--text-gray);">
+                <p style="margin-bottom: 5px;"><strong>Demo Credentials:</strong></p>
+                <p>Username: admin</p>
+                <p>Password: admin123</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>
